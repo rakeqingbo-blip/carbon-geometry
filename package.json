@@ -1,0 +1,10 @@
+{
+  "name": "glenino-carbon-geometry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nominal round-tube and rectangular-sheet volume and user-density mass calculator",
+  "scripts": {
+    "test": "node test.cjs"
+  },
+  "license": "MIT"
+}
